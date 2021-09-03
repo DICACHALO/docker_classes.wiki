@@ -16,6 +16,10 @@ En mi caso devuleve una respuesta como la siguiente:
 
 _Docker version 20.10.6, build 370c289_
 
+Si queremos más detalles:
+
+`docker info`
+
 Observaciones:
 
 En _Preferences / Resources_ podemos ver cuántos recursos le estamos dando a la máquina virtual de Docker. (Mac)
