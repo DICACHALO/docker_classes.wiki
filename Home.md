@@ -1,6 +1,6 @@
 Welcome to the docker_classes wiki!
 
-Docker corre en Linux nativamente, si lo ejecutamos en otro sistema operativo se ejecuta un máquina virtual para ello.
+Docker corre en Linux nativamente, si lo ejecutamos en otro sistema operativo se ejecuta un máquina virtual.
 
 Instalación en Windows 10
 
